@@ -1,0 +1,13 @@
+project_id = "alkxqivauqqhfqvtgpic"
+
+[functions.fetch-competitor-data]
+verify_jwt = false
+
+[functions.fetch-industry-benchmarks]
+verify_jwt = false
+
+[functions.generate-ai-insights]
+verify_jwt = false
+
+[functions.assess-risks]
+verify_jwt = false
